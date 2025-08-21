@@ -1,0 +1,331 @@
+/* VARIABLES CSS - Paleta elegante para estudio jurídico */
+        :root {
+            --color-dorado: #D4AF37;         /* Dorado elegante */
+            --color-dorado-oscuro: #B8860B;  /* Dorado oscuro para hover */
+            --color-oliva: #265015;          /* Verde oliva sofisticado */
+            --color-oliva-claro: #6B8E23;    /* Oliva claro para detalles */
+            --color-blanco: #FFFFFF;         /* Blanco puro */
+            --color-gris-claro: #F5F5F5;     /* Fondo claro */
+            --color-texto: #2C3E50;          /* Texto oscuro elegante */
+            
+            --sombra-suave: 0 4px 6px rgba(0, 0, 0, 0.1);
+            --transicion: all 0.3s ease;
+        }
+
+        /* RESET Y ESTILOS BASE */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            background-color: var(--color-blanco);
+            color: var(--color-texto);
+            line-height: 1.6;
+            overflow-x: hidden;
+            background: linear-gradient(rgba(255, 255, 255, 0.541), rgba(248, 248, 248, 0.95)),
+                        url('../CSS/IMAGENES/backgroundInicio.jpg') center/cover no-repeat;
+            background-size: cover;
+            background-attachment: fixed; /* Hace que el fondo quede fijo */
+    }
+        .logo-image {
+            height: 50px;
+            margin-left: 2rem;
+            position: absolute;
+            top: 50%;
+            left: 0;
+        transform: translateY(-50%);
+        opacity: 0.85; /* Más transparencia */
+        border-radius: 8px; /* Bordes suavizados */
+        box-shadow: 0 2px 8px rgba(0,0,0,0.10); /* Sombra suave */
+        border: 2px solid rgba(212, 175, 55, 0.4); /* Borde dorado sutil */
+        background: rgba(255,255,255,0.15); /* Fondo translúcido */
+        backdrop-filter: blur(1px); /* Suaviza el fondo detrás del logo */
+}
+
+        /* HEADER ELEGANTE */
+        header {
+            background: linear-gradient(135deg, var(--color-oliva) 0%, var(--color-oliva-claro) 100%);
+            padding: 1rem 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: var(--sombra-suave);
+            animation: slideDown 0.5s ease;
+        }
+
+        @keyframes slideDown {
+            from { transform: translateY(-100%); }
+            to { transform: translateY(0); }
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        nav a {
+            color: var(--color-blanco);
+            text-decoration: none;
+            font-weight: 500;
+            padding: 0.5rem 1rem;
+            border-radius: 25px;
+            transition: var(--transicion);
+            position: relative;
+        }
+
+        nav a:hover {
+            background-color: var(--color-dorado);
+            color: var(--color-oliva);
+            transform: translateY(-2px);
+        }
+
+        nav a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 50%;
+            width: 0;
+            height: 2px;
+            background: var(--color-dorado);
+            transition: var(--transicion);
+            transform: translateX(-50%);
+        }
+
+        nav a:hover::after {
+            width: 80%;
+        }
+
+        /* MAIN CONTENT - HERO SECTION */
+        main {
+            margin-top: 80px;
+            min-height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 2rem;
+            
+        }
+        /*esto se puede ir bien a la verga*/
+        .office-image {
+            width: 20vw;           /* Ajusta el tamaño según prefieras */
+            max-width: 500px;
+            min-width: 300px;
+            height: auto;
+            margin-top: 30px;     /* Hace que suba y se superponga con el fondo */
+            margin-bottom: 30px;
+            box-shadow: 0 8px 32px rgba(44,62,80,0.18);
+            border-radius: 18px;
+            opacity: 0.92;         /* Un poco de transparencia para ver el fondo */
+            position: relative;
+            z-index: 2;
+        }
+        section {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            color: var(--color-oliva);
+            padding: 4rem 2rem;
+            line-height: 1.6;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+    }
+        .instalaciones h2,
+        .instalaciones p {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            color: var(--color-oliva);
+            text-align: center;
+    }
+
+        /* SECCIÓN DE UBICACIÓN */
+        .ubicacion {
+            padding: 4rem 2rem;
+            
+            text-align: center;
+    }
+
+        .ubicacion h2 {
+            color: var(--color-oliva);
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            position: relative;
+    }
+
+        .ubicacion h2::after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 3px;
+            background: var(--color-dorado);
+            margin: 1rem auto;
+            border-radius: 2px;
+    }
+
+        .ubicacion > p {
+            color: var(--color-texto);
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            opacity: 0.8;
+    }
+
+    /* CONTENEDOR DEL MAPA */
+        .mapa-container {
+            max-width: 1000px;
+            margin: 0 auto 2rem auto;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: var(--sombra-suave);
+            border: 3px solid var(--color-dorado);
+            transition: var(--transicion);
+    }
+
+        .mapa-container:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    }
+
+        .mapa-container iframe {
+            display: block;
+            border-radius: 10px;
+    }
+
+/* INFORMACIÓN DE UBICACIÓN */
+        .info-ubicacion {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 1.5rem;
+            background: linear-gradient(135deg, var(--color-gris-claro) 0%, #f0f0f0 100%);
+            border-radius: 10px;
+            border-left: 4px solid var(--color-dorado);
+    }
+
+        .info-ubicacion p {
+            margin-bottom: 0.8rem;
+            font-size: 1.1rem;
+    }
+
+        .info-ubicacion strong {
+            color: var(--color-oliva);
+            font-weight: 600;
+    }
+
+/* RESPONSIVE */ 
+        @media (max-width: 768px) {
+            .ubicacion {
+            padding: 3rem 1rem;
+        }
+    
+        .ubicacion h2 {
+            font-size: 2rem;
+        }
+    
+        .mapa-container {
+            margin: 0 auto 1.5rem auto;
+        }
+    
+        .mapa-container iframe {
+            height: 300px;
+        }
+    
+        .info-ubicacion {
+            padding: 1rem;
+        }
+    
+        .info-ubicacion p {
+            font-size: 1rem;
+        }
+}
+
+        h1 {
+            font-size: 3rem;
+            color: var(--color-oliva);
+            margin-bottom: 1rem;
+            animation: fadeInUp 1s ease;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        h1::after {
+            content: '';
+            display: block;
+            width: 100px;
+            height: 3px;
+            background: var(--color-dorado);
+            margin: 1rem auto;
+            border-radius: 2px;
+        }
+
+        main p {
+            font-size: 1.2rem;
+            color: var(--color-texto);
+            max-width: 600px;
+            margin-bottom: 2rem;
+            animation: fadeInUp 1s ease 0.2s both;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* FOOTER ELEGANTE */
+        footer {
+            background: var(--color-oliva);
+            color: var(--color-blanco);
+            text-align: center;
+            padding: 2rem;
+            margin-top: auto;
+        }
+
+        footer p {
+            opacity: 0.9;
+            font-size: 0.9rem;
+        }
+
+        /* ANIMACIONES ADICIONALES */
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+
+        /* RESPONSIVE DESIGN */
+        @media (max-width: 768px) {
+            nav ul {
+                flex-direction: column;
+                gap: 1rem;
+                align-items: center;
+            }
+
+            h1 {
+                font-size: 2rem;
+            }
+
+            main p {
+                font-size: 1rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            nav a {
+                padding: 0.5rem;
+                font-size: 0.9rem;
+            }
+
+            h1 {
+                font-size: 1.8rem;
+            }
+        }
